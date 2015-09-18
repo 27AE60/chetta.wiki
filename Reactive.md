@@ -1,1 +1,1 @@
-
+[Component Folder Structure](https://github.com/27AE60/reactive/wiki/Component-Folder-Structure)
